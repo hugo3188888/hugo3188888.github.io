@@ -16,7 +16,7 @@
 title: "WONG Hon Yin"
 subtitle: "Accounting & Data Analytics"
 name: "WONG Hon Yin"
-description: "Personal website of Hanyan Wang, student of Accounting Data Management and Analytics."
+description: "Personal website of WONG Hon Yin, student of Accounting Data Management and Analytics."
 minimal_mistakes_skin: default
 search: true
 
@@ -55,7 +55,7 @@ plugins:
   
 author:
   name: "WONG Hon Yin"
-  avatar: "/assets/images/bio-photo.jpg"   # optional – upload a photo later if you want
+  avatar: "/assets/images/WONG Hon Yin (1).jpg"   # optional – upload a photo later if you want
   bio: "Undergraduate student at the University of Hong Kong studying Accounting Data Management and Analytics. Interested in data analysis, financial modeling, and using R for accounting research."
   location: "Hong Kong"
   links:
