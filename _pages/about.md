@@ -1,3 +1,9 @@
+permalink: /about/
+title: "About"
+
+## About
+
+I am an undergraduate student at the University of Hong Kong majoring in Accounting Data Management and Analytics. I am interested in applying data analysis and statistical methods to accounting and finance questions, particularly using R for data cleaning, modeling, and visualization. This website hosts my academic projects and coursework.
 
 ## Projects
 
